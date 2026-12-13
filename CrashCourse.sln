@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Boxophobic.Utils.Editor", "Boxophobic.Utils.Editor.csproj", "{75b40d1f-e5ec-ca74-a231-f41bdc85a66f}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{fbb8e70e-48c3-663b-49f5-0dc62f4497ec}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Boxophobic.SkyboxCubemapExtended.Editor", "Boxophobic.SkyboxCubemapExtended.Editor.csproj", "{e45b400a-7058-0c4e-e848-cf0c23c89d46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{cbdbb421-9453-f5be-95de-68ee65be856c}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Boxophobic.Utils.Scripts", "Boxophobic.Utils.Scripts.csproj", "{835cf790-7c0f-00dc-be1c-8c3ea88e933b}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75b40d1f-e5ec-ca74-a231-f41bdc85a66f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75b40d1f-e5ec-ca74-a231-f41bdc85a66f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{fbb8e70e-48c3-663b-49f5-0dc62f4497ec}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{fbb8e70e-48c3-663b-49f5-0dc62f4497ec}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e45b400a-7058-0c4e-e848-cf0c23c89d46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e45b400a-7058-0c4e-e848-cf0c23c89d46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cbdbb421-9453-f5be-95de-68ee65be856c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cbdbb421-9453-f5be-95de-68ee65be856c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{835cf790-7c0f-00dc-be1c-8c3ea88e933b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{835cf790-7c0f-00dc-be1c-8c3ea88e933b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
